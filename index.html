@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Proyecto Aula | Artes y Emociones
+    </title>
+
+    <link
+    rel="stylesheet"
+    href="proyecto.css">
+
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- BIENVENIDA -->
+
+    <section class="bienvenida">
+
+        <div class="bienvenida-box">
+
+            <img
+            src="https://www.cecyt14.ipn.mx/assets/files/cecyt14/img/escudo_cecyt_14_2018_color.png"
+            alt="Logo"
+            class="logo-bienvenida">
+
+            <h1>
+                Proyecto Aula
+            </h1>
+
+            <h2>
+                Artes, Emociones y Tecnología
+            </h2>
+
+            <p>
+
+                Bienvenido al proyecto del
+                Centro de Estudios Tecnológicos
+                No. 14.
+
+            </p>
+
+            <input
+            type="text"
+            id="nombreUsuario"
+            placeholder="Escribe tu nombre">
+
+            <button
+            onclick="guardarNombre()">
+
+                Comenzar
+
+            </button>
+
+        </div>
+
+    </section>
+
+  
+
+    <div id="contenidoPrincipal">
+
+      
+        <nav class="navbar">
+
+            <div class="logo-container">
+
+                <img
+                src="https://www.cecyt14.ipn.mx/assets/files/cecyt14/img/escudo_cecyt_14_2018_color.png"
+                alt="CECyT 14"
+                class="logo">
+
+                <div>
+
+                    <h1 id="titulo">
+
+                        CECyT 14
+
+                    </h1>
+
+                    <p>
+
+                        Grupo 21M6
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="menu">
+
+                <a href="#arte">
+                    Arte
+                </a>
+
+                <a href="#emociones">
+                    Emociones
+                </a>
+
+                <a href="#tecnologia">
+                    Tecnología
+                </a>
+
+                <a href="#galeria">
+                    Galería
+                </a>
+
+                <a href="#expresate">
+                    Exprésate
+                </a>
+
+                <select
+                id="idioma"
+                onchange="cambiarIdioma()">
+
+                    <option value="es">
+                        🇲🇽 Español
+                    </option>
+
+                    <option value="en">
+                        🇺🇸 English
+                    </option>
+
+                </select>
+
+            </div>
+
+        </nav>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <h2 id="heroTitulo">
+
+                    Las Artes:
+                    Expresión de las
+                    Emociones Humanas
+
+                </h2>
+
+                <p id="heroTexto">
+
+                    El arte permite expresar
+                    sentimientos, pensamientos
+                    e ideas que muchas veces
+                    las palabras no pueden
+                    comunicar.
+
+                </p>
+
+                <p class="frase-portada">
+
+                    "Toda emoción puede
+                    convertirse en arte."
+
+                </p>
+
+                <a
+                href="#arte"
+                class="btn">
+
+                    Explorar Proyecto
+
+                </a>
+
+            </div>
+
+        </section>
+
+        
+
+        <section
+        id="arte"
+        class="section">
+
+            <h2>
+
+                ¿Qué es el Arte?
+
+            </h2>
+
+            <p class="descripcion">
+
+                El arte es una de las formas
+                más antiguas de expresión
+                humana.
+
+                A través de él, las personas
+                comunican emociones,
+                experiencias, creencias e ideas.
+
+                Cada obra representa una
+                visión única del mundo.
+
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+
+                    <h3>
+                        🎨 Pintura
+                    </h3>
+
+                    <p>
+
+                        Expresa emociones
+                        mediante colores,
+                        formas y técnicas.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>
+                        🎵 Música
+                    </h3>
+
+                    <p>
+
+                        Comunica sentimientos
+                        por medio del sonido
+                        y el ritmo.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>
+                        💃 Danza
+                    </h3>
+
+                    <p>
+
+                        Utiliza el cuerpo
+                        como herramienta
+                        de expresión.
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>
+                        🗿 Escultura
+                    </h3>
+
+                    <p>
+
+                        Representa ideas
+                        mediante formas
+                        tridimensionales.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+       
+
+<section
+id="emociones"
+class="section">
+
+    <h2>
+
+        Emociones en el Arte
+
+    </h2>
+
+    <p class="descripcion">
+
+        Las emociones son una parte
+        fundamental del arte.
+
+        Una misma obra puede generar
+        sentimientos distintos en cada
+        persona dependiendo de sus
+        experiencias y perspectivas.
+
+    </p>
+
+    <div class="emociones-grid">
+
+        <div class="emocion">
+
+            😊
+
+            <h3>
+                Alegría
+            </h3>
+
+            <p>
+                Sensación de felicidad,
+                entusiasmo y bienestar.
+            </p>
+
+        </div>
+
+        <div class="emocion">
+
+            ❤️
+
+            <h3>
+                Amor
+            </h3>
+
+            <p>
+                Expresión de afecto,
+                unión y cariño.
+            </p>
+
+        </div>
+
+        <div class="emocion">
+
+            😢
+
+            <h3>
+                Tristeza
+            </h3>
+
+            <p>
+                Refleja nostalgia,
+                pérdida y reflexión.
+            </p>
+
+        </div>
+
+        <div class="emocion">
+
+            😨
+
+            <h3>
+                Miedo
+            </h3>
+
+            <p>
+                Emoción relacionada
+                con incertidumbre
+                y preocupación.
+            </p>
+
+        </div>
+
+        <div class="emocion">
+
+            🌟
+
+            <h3>
+                Esperanza
+            </h3>
+
+            <p>
+                Confianza en un
+                futuro positivo.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TECNOLOGÍA -->
+
+<section
+id="tecnologia"
+class="section">
+
+    <h2>
+
+        Arte y Tecnología
+
+    </h2>
+
+    <p class="descripcion">
+
+        Actualmente la tecnología
+        ha revolucionado la forma
+        en que se crea y comparte
+        el arte.
+
+        Gracias a herramientas
+        digitales, los artistas pueden
+        desarrollar nuevas experiencias
+        visuales y sonoras.
+
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>
+                🖥️ Arte Digital
+            </h3>
+
+            <p>
+
+                Creación artística
+                mediante software
+                especializado.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                🎬 Animación
+            </h3>
+
+            <p>
+
+                Da vida a personajes
+                e historias mediante
+                imágenes en movimiento.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                🤖 Inteligencia Artificial
+            </h3>
+
+            <p>
+
+                Nuevas formas de
+                creación y exploración
+                artística.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>
+                🎮 Videojuegos
+            </h3>
+
+            <p>
+
+                Combinan arte visual,
+                música y narrativa.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALERÍA -->
+
+<section
+id="galeria"
+class="section">
+
+    <h2>
+
+        Galería de Obras
+
+    </h2>
+
+    <p class="descripcion">
+
+        Algunas obras han logrado
+        transmitir emociones tan
+        intensas que siguen siendo
+        admiradas siglos después
+        de su creación.
+
+    </p>
+
+    <div class="galeria">
+
+        <img
+        src="https://tse4.mm.bing.net/th/id/OIP.wzqCGbmadSLFTRUTjNdmRwHaDt?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Obra 1">
+
+        <img
+        src="https://tse3.mm.bing.net/th/id/OIP.p1DVSb_8TzbuY2PSu2B7DwHaFP?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Obra 2">
+
+        <img
+        src="https://th.bing.com/th/id/R.31ce827917827f8137c5c387a7c752f1?rik=lHjjI0GpVgO6kg&pid=ImgRaw&r=0"
+        alt="Obra 3">
+
+        <img
+        src="https://tse1.explicit.bing.net/th/id/OIP.qFag34sQbfM9ZcOohU0fnQHaLH?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Obra 4">
+
+        <img
+        src="https://images.pexels.com/photos/358010/pexels-photo-358010.jpeg?cs=srgb&dl=pexels-pixabay-358010.jpg&fm=jpg"
+        alt="Obra 5">
+
+        <img
+        src="https://tse4.mm.bing.net/th/id/OIP.MbwnAqdM7e3nGdobgSWcoQHaDt?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Obra 7">
+         <img
+        src="https://tse2.mm.bing.net/th/id/OIP.asYxe1PX4BtQ6hupvL_kIAHaLE?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Obra 8">
+         <img
+        src="https://th.bing.com/th/id/R.3050cf81d9171d926a040e780f489c5d?rik=MxtC6oKNThLw0Q&pid=ImgRaw&r=0"
+        alt="Obra 9">
+          <img
+        src="https://4.bp.blogspot.com/-VScz-hmPxro/WHkzaqNdoOI/AAAAAAAAAeA/jhDvZXJKp7IAYA_7BdumPsM8_0uvvyKTACLcB/s1600/arkilinea_arquitectura%2By%2Barte%2B04.jpg"
+        alt="Obra 10">
+         <img
+        src="https://inba.gob.mx/multimedia/prensa/galerias/17350/17350-IMG_BG_POST-whatsapp_image_2023-02-15_at_10.46.34.jpeg"
+        alt="Obra 11">
+         <img
+        src="https://tse3.mm.bing.net/th/id/OIP.gEnTLb6PEbMGeTtFLdqExgHaE7?cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Obra 12">
+
+    </div>
+
+</section>
+
+<!-- MÚSICA Y EMOCIONES -->
+
+<section
+class="section">
+
+    <h2>
+
+        Música y Emociones
+
+    </h2>
+
+    <p class="descripcion">
+
+        La música tiene el poder
+        de influir en nuestro estado
+        de ánimo y acompañarnos
+        en distintos momentos de la vida.
+
+    </p>
+
+    <select
+    id="emocionMusica"
+    onchange="musicaEmocion()">
+
+        <option value="">
+            Selecciona una emoción
+        </option>
+
+        <option value="feliz">
+            😊 Feliz
+        </option>
+
+        <option value="triste">
+            😢 Triste
+        </option>
+
+        <option value="calma">
+            😌 Tranquilo
+        </option>
+
+        <option value="energia">
+            ⚡ Energético
+        </option>
+
+    </select>
+
+    <p id="resultadoMusica"></p>
+
+</section>
+<!-- EXPRÉSATE -->
+
+<section
+id="expresate"
+class="section">
+
+    <h2>
+
+        Exprésate a través del Arte
+
+    </h2>
+
+    <p class="descripcion">
+
+        Así como los artistas plasman sus emociones,
+        tú también puedes expresarte mediante dibujos,
+        colores y pensamientos.
+
+    </p>
+
+    <div class="herramientas">
+
+        <input
+        type="color"
+        id="colorPicker">
+
+        <input
+        type="range"
+        id="sizePicker"
+        min="1"
+        max="20"
+        value="5">
+
+        <button
+        onclick="limpiarCanvas()">
+
+            Limpiar
+
+        </button>
+
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+</section>
+
+<!-- MURO DE PENSAMIENTOS -->
+
+<section class="section">
+
+    <h2>
+
+        Comparte tu Pensamiento
+
+    </h2>
+
+    <p class="descripcion">
+
+        Escribe una emoción, idea o reflexión
+        inspirada por el arte.
+
+    </p>
+
+    <textarea
+    id="emocionTexto"
+    placeholder="¿Qué te hizo sentir esta experiencia?">
+    </textarea>
+
+    <br>
+
+    <button
+    onclick="guardarMensaje()">
+
+        Compartir
+
+    </button>
+
+    <div id="muro"></div>
+
+</section>
+
+<!-- COLORES Y EMOCIONES -->
+
+<section class="section">
+
+    <h2>
+
+        Colores y Emociones
+
+    </h2>
+
+    <p class="descripcion">
+
+        Los colores pueden transmitir
+        diferentes sensaciones y estados
+        emocionales.
+
+    </p>
+
+    <div class="colores">
+
+        <button
+        onclick="mostrarColor('rojo')">
+
+            🔴
+
+        </button>
+
+        <button
+        onclick="mostrarColor('azul')">
+
+            🔵
+
+        </button>
+
+        <button
+        onclick="mostrarColor('amarillo')">
+
+            🟡
+
+        </button>
+
+        <button
+        onclick="mostrarColor('verde')">
+
+            🟢
+
+        </button>
+
+    </div>
+
+    <p id="resultadoColor"></p>
+
+</section>
+
+<!-- REFLEXIONES -->
+
+<section class="section">
+
+    <h2>
+
+        Reflexión Final
+
+    </h2>
+
+    <p>
+
+        Descubre una reflexión sobre
+        el arte, las emociones y la creatividad.
+
+    </p>
+
+    <button
+    onclick="reflexion()">
+
+        Mostrar Reflexión
+
+    </button>
+
+    <p id="reflexionTexto"></p>
+
+</section>
+
+<!-- CERTIFICADO -->
+
+<section class="section certificado">
+
+    <h2>
+
+        Certificado Simbólico
+
+    </h2>
+
+    <p>
+
+        Gracias por visitar nuestro proyecto.
+
+    </p>
+
+    <div
+    id="certificado"
+    class="certificado-box">
+
+        <h3>
+
+            🏆 CERTIFICADO DE PARTICIPACIÓN
+
+        </h3>
+
+        <p>
+
+            Se reconoce a:
+
+        </p>
+
+        <h1
+        id="nombreCertificado">
+
+            Tu Nombre
+
+        </h1>
+
+        <p>
+
+            Por participar en el proyecto:
+
+        </p>
+
+        <h4>
+
+            Las Artes:
+            Expresión de las Emociones Humanas
+
+        </h4>
+
+        <br>
+
+        <p>
+
+            Centro de Estudios Tecnológicos No. 14
+
+        </p>
+
+        <p>
+
+            Grupo 21M6
+
+        </p>
+
+        <br>
+
+        <p>
+
+            "Toda emoción puede convertirse en arte."
+
+        </p>
+
+        <br>
+
+        <button
+        onclick="descargarCertificado()">
+
+            Descargar Certificado
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>
+
+        Centro de Estudios Tecnológicos No. 14
+
+    </h3>
+
+    <p>
+
+        Proyecto Aula
+
+    </p>
+
+    <p>
+
+        Grupo 21M6
+
+    </p>
+
+    <p>
+
+        Artes, Emociones y Tecnología
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</div>
+
+</body>
+
+</html>
