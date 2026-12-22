@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un ramo para Sakura 🌷</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at top,#fff4fb,#f4e7ff 65%,#e8dcff);font-family:Georgia,serif;color:#633b68;text-align:center}
+main{width:min(100%,620px);padding:26px 18px 30px;background:#ffffffb8;border:1px solid #fff;border-radius:28px;box-shadow:0 18px 60px #9b6eaa30}
+h1{font-size:clamp(26px,6vw,38px);margin:4px 0 8px}p{font-family:Arial,sans-serif;color:#876a89;margin:8px 0 18px}
+.bouquet{display:flex;justify-content:center;align-items:end;gap:5px;min-height:280px;padding:10px 0 0;position:relative}
+.flower{width:clamp(62px,14vw,90px);height:220px;position:relative;cursor:pointer;border:0;background:none;padding:0;transition:transform .25s}
+.flower:hover{transform:translateY(-7px)}.flower:focus-visible{outline:3px solid #9d6ac2;border-radius:12px}
+.stem{position:absolute;left:50%;top:85px;height:130px;width:4px;background:#57966a;transform:rotate(var(--tilt));transform-origin:top;border-radius:5px}
+.leaf{position:absolute;top:145px;left:50%;width:27px;height:13px;background:#70ae7d;border-radius:100% 0 100% 0;transform:rotate(-28deg)}
+.head{position:absolute;top:16px;left:50%;width:66px;height:66px;transform:translateX(-50%)}
+.petal{position:absolute;width:25px;height:34px;left:21px;top:0;border-radius:55% 55% 45% 45%;background:var(--petal);transform-origin:50% 33px;box-shadow:inset 0 -3px 5px #00000010}
+.petal:nth-child(1){transform:rotate(0deg)}.petal:nth-child(2){transform:rotate(60deg)}.petal:nth-child(3){transform:rotate(120deg)}.petal:nth-child(4){transform:rotate(180deg)}.petal:nth-child(5){transform:rotate(240deg)}.petal:nth-child(6){transform:rotate(300deg)}
+.center{position:absolute;left:26px;top:26px;width:15px;height:15px;background:#f6c85d;border-radius:50%;border:2px solid #e6a94a}
+.flower.picked{opacity:.45;transform:scale(.88);cursor:default}.flower.picked:after{content:'✓';position:absolute;top:0;right:2px;color:#6d9b71;font:bold 22px Arial}
+.wrap{width:210px;height:55px;margin:-2px auto 0;background:linear-gradient(110deg,#d88ba9,#b96e96);clip-path:polygon(0 0,100% 0,85% 100%,15% 100%);border-radius:0 0 10px 10px}
+#message{display:none;margin:18px auto 0;padding:18px 14px;background:#fff0f7;border-radius:18px;font-size:clamp(23px,5vw,31px);color:#a34479;line-height:1.35;animation:pop .6s ease}
+#message small{display:block;font:14px Arial,sans-serif;color:#89677e;margin-top:9px}
+@keyframes pop{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:scale(1)}}
+</style>
+</head>
+<body><main>
+<h1>Un ramo para ti, Sakura 🌸</h1>
+<p>Presiona cada flor para descubrir el mensaje que guarda.</p>
+<section class="bouquet" aria-label="Ramo de ocho flores" id="bouquet"></section>
+<div class="wrap"></div>
+<div id="message">Sakura, eres el amor de mi vida. 💗<small>Este ramo es para recordarte lo especial que eres.</small></div>
+</main>
+<script>
+const colors=['#f4a6c5','#d9a8ef','#f7c3d6','#f0a0a8','#c7a5e8','#f5b7d0','#e9a6bc','#d7b1ee'];
+const bouquet=document.getElementById('bouquet');let count=0;
+colors.forEach((color,i)=>{
+ const b=document.createElement('button');b.className='flower';b.style.setProperty('--petal',color);b.style.setProperty('--tilt',(-18+i*5)+'deg');b.setAttribute('aria-label','Presionar flor '+(i+1));
+ b.innerHTML='<span class="stem"></span><span class="leaf"></span><span class="head">'+Array.from({length:6},()=>'<i class="petal"></i>').join('')+'<i class="center"></i></span>';
+ b.addEventListener('click',()=>{if(b.classList.contains('picked'))return;b.classList.add('picked');b.disabled=true;count++;if(count===colors.length)document.getElementById('message').style.display='block';});
+ bouquet.appendChild(b);
+});
+</script></body></html>
